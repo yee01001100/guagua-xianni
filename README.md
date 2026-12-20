@@ -2,8 +2,8 @@
 
 一个不需要构建、直接打开就能看的静态纪念网站。按 **2026 年 12 月 20 日** 计算，是你们在一起的 **第 534 天**；纪念日是每年 **7 月 5 日**。页面会按北京时间自动更新在一起天数，并计算下一个周年。
 
-线上地址：<https://yee01001100.github.io/our-534-days/>  
-仓库地址：<https://github.com/yee01001100/our-534-days>
+线上地址：<https://yee01001100.github.io/guagua-xianni/>  
+仓库地址：<https://github.com/yee01001100/guagua-xianni>
 
 ## 当前版本
 
@@ -75,8 +75,8 @@ love-534-site/
 
 ## 已部署到 GitHub Pages
 
-- 仓库：<https://github.com/yee01001100/our-534-days>（public，独立项目仓库）
-- 线上地址：<https://yee01001100.github.io/our-534-days/>
+- 仓库：<https://github.com/yee01001100/guagua-xianni>（public，独立项目仓库）
+- 线上地址：<https://yee01001100.github.io/guagua-xianni/>
 - 托管方式：`main` 分支根目录，已开启 HTTPS 强制跳转
 - 原博客仓库 `yee01001100/yee01001100.github.io` 未被修改，博客首页仍独立运行
 - `.nojekyll` 已提交，Pages 会直接按静态文件发布，无需构建命令
